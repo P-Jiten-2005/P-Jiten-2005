@@ -1,6 +1,6 @@
 <!-- Profile README for P-Jiten-2005. Built with: capsule-render, readme-typing-svg,
      shields.io, komarev views counter, github-readme-stats, streak-stats,
-     github-readme-activity-graph, skillicons.dev -->
+     skillicons.dev -->
 
 <div align="center">
 
@@ -121,8 +121,6 @@ status      : ONLINE ████████████ 100%
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=P-Jiten-2005&layout=compact&theme=github_dark&hide_border=true&title_color=00ff41&text_color=c9d1d9&bg_color=0d1117" />
 
 <img src="https://streak-stats.demolab.com?user=P-Jiten-2005&theme=github-dark-blue&hide_border=true&stroke=00ff41&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=P-Jiten-2005&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" width="100%" />
 
 </div>
 
